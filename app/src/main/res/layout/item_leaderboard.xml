@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginBottom="@dimen/_16sdp">
+
+    <TextView
+        android:id="@+id/detailTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:fontFamily="@font/nexa_light"
+        android:text="Lets compete for a 5 mile race &amp; see who completes first!"
+        android:textColor="@color/leaderboardGrayTextColor"
+        android:textSize="@dimen/_12sdp" />
+
+
+    <ImageView
+        android:id="@+id/location"
+        android:layout_width="@dimen/_16sdp"
+        android:layout_height="@dimen/_16sdp"
+        android:src="@drawable/loc_icon"
+        android:layout_below="@+id/detailTextView"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"/>
+
+    <TextView
+        android:id="@+id/locationTextView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignTop="@+id/location"
+        android:layout_alignBottom="@+id/location"
+        android:layout_marginLeft="@dimen/_8sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:layout_toRightOf="@+id/location"
+        android:fontFamily="@font/nexa_light"
+        android:gravity="center_vertical"
+        android:text="California Beach, California, USA"
+        android:textColor="@color/leaderboardGrayTextColor"
+        android:textSize="@dimen/_12sdp" />
+
+    <ImageView
+        android:id="@+id/distance"
+        android:layout_width="@dimen/_16sdp"
+        android:layout_height="@dimen/_16sdp"
+        android:src="@drawable/distance_icon"
+        android:layout_below="@+id/location"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"/>
+
+    <TextView
+        android:id="@+id/distanceTextView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignTop="@+id/distance"
+        android:layout_alignBottom="@+id/distance"
+        android:layout_marginLeft="@dimen/_8sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:layout_toRightOf="@+id/distance"
+        android:fontFamily="@font/nexa_light"
+        android:gravity="center_vertical"
+        android:text="5 Miles"
+        android:textColor="@color/leaderboardGrayTextColor"
+        android:textSize="@dimen/_12sdp" />
+
+    <RelativeLayout
+        android:id="@+id/joinedLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/orange_rounded_bg"
+        android:layout_alignRight="@+id/detailTextView"
+        android:layout_alignTop="@+id/distanceTextView"
+        android:layout_below="@+id/distance"
+        android:layout_marginTop="@dimen/_8sdp">
+        <ImageView
+            android:id="@+id/joinedIcon"
+            android:layout_width="@dimen/_12sdp"
+            android:layout_height="@dimen/_12sdp"
+            android:src="@drawable/joined_icon"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:layout_marginBottom="@dimen/_4sdp"/>
+
+
+        <TextView
+            android:id="@+id/joinedTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_8sdp"
+            android:layout_marginRight="@dimen/_8sdp"
+            android:layout_toRightOf="@+id/joinedIcon"
+            android:fontFamily="@font/nexa_light"
+            android:gravity="center_vertical"
+            android:text="0 Joined"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp" />
+    </RelativeLayout>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_16sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:outlineAmbientShadowColor="@color/colorPrimary"
+        android:outlineSpotShadowColor="@color/colorPrimary"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardElevation="@dimen/_4sdp"
+        android:layout_below="@+id/joinedLayout">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp">
+
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:src="@drawable/jennifer" />
+
+            <TextView
+                android:id="@+id/nameTextView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/imageView1"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView1"
+                android:fontFamily="@font/nexa_bold"
+                android:text="Jennifer"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:id="@+id/completedTextView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/nameTextView1"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView1"
+                android:fontFamily="@font/nexa_light"
+                android:text="Not Completed"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_10sdp" />
+
+            <TextView
+                android:id="@+id/caloriesTextView1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/nexa_light"
+                android:text="419 Calories"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:layout_alignParentRight="true"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:outlineAmbientShadowColor="@color/colorPrimary"
+        android:outlineSpotShadowColor="@color/colorPrimary"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardElevation="@dimen/_4sdp"
+        android:layout_below="@+id/cardView1"
+        android:layout_marginBottom="@dimen/_16sdp">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:src="@drawable/jennifer" />
+
+            <TextView
+                android:id="@+id/nameTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/imageView2"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView2"
+                android:fontFamily="@font/nexa_bold"
+                android:text="Jennifer"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:id="@+id/completedTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/nameTextView2"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView2"
+                android:fontFamily="@font/nexa_light"
+                android:text="Not Completed"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_10sdp" />
+
+            <TextView
+                android:id="@+id/caloriesTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/nexa_light"
+                android:text="419 Calories"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:layout_alignParentRight="true"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:outlineAmbientShadowColor="@color/colorPrimary"
+        android:outlineSpotShadowColor="@color/colorPrimary"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardElevation="@dimen/_4sdp"
+        android:layout_below="@+id/cardView2"
+        android:layout_marginBottom="@dimen/_16sdp">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp">
+
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:src="@drawable/jennifer" />
+
+            <TextView
+                android:id="@+id/nameTextView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/imageView3"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView3"
+                android:fontFamily="@font/nexa_bold"
+                android:text="Jennifer"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:id="@+id/completedTextView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/nameTextView3"
+                android:layout_marginLeft="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginRight="@dimen/_16sdp"
+                android:layout_toRightOf="@+id/imageView3"
+                android:fontFamily="@font/nexa_light"
+                android:text="Not Completed"
+                android:textColor="@color/leaderboardGrayTextColor"
+                android:textSize="@dimen/_10sdp" />
+
+            <TextView
+                android:id="@+id/caloriesTextView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/nexa_light"
+                android:text="419 Calories"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp"
+                android:layout_alignParentRight="true"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_below="@+id/cardView3"
+        android:layout_alignLeft="@+id/cardView1"
+        android:layout_alignRight="@+id/cardView1"
+        android:background="@color/lineGrayColor"
+        android:layout_marginTop="@dimen/_8sdp"/>
+
+
+
+</RelativeLayout>

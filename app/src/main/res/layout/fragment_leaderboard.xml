@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".LeaderboardFragment">
+
+    <ImageView
+        android:id="@+id/chooseBikeBG"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintWidth_percent="0.9"
+        app:layout_constraintHeight_percent="0.1"
+        app:layout_constraintVertical_bias="0.02"
+        android:src="@drawable/choose_bike_bg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <ImageView
+        android:id="@+id/boat"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintWidth_percent="0.09"
+        app:layout_constraintHeight_percent="0.05"
+        app:layout_constraintHorizontal_bias="0.08"
+        android:src="@drawable/boat"
+        app:layout_constraintStart_toStartOf="@+id/chooseBikeBG"
+        app:layout_constraintEnd_toEndOf="@+id/chooseBikeBG"
+        app:layout_constraintTop_toTopOf="@+id/chooseBikeBG"
+        app:layout_constraintBottom_toBottomOf="@+id/chooseBikeBG"/>
+
+    <ImageView
+        android:id="@+id/nextImageView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintWidth_percent="0.15"
+        app:layout_constraintHeight_percent="0.08"
+        app:layout_constraintHorizontal_bias="0.97"
+        android:src="@drawable/next"
+        app:layout_constraintStart_toStartOf="@+id/chooseBikeBG"
+        app:layout_constraintEnd_toEndOf="@+id/chooseBikeBG"
+        app:layout_constraintTop_toTopOf="@+id/chooseBikeBG"
+        app:layout_constraintBottom_toBottomOf="@+id/chooseBikeBG"/>
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="Choose Water Bike Type"
+        android:textColor="@color/black"
+        android:gravity="center_vertical"
+        android:textSize="@dimen/_12sdp"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:fontFamily="@font/nexa_light"
+        app:layout_constraintStart_toEndOf="@+id/boat"
+        app:layout_constraintEnd_toStartOf="@+id/nextImageView"
+        app:layout_constraintTop_toTopOf="@+id/chooseBikeBG"
+        app:layout_constraintBottom_toBottomOf="@+id/chooseBikeBG"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        tools:listitem="@layout/item_leaderboard"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/chooseBikeBG"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="@dimen/_8sdp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

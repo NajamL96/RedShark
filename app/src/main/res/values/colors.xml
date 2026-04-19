@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#EA571C</color>
+    <color name="blackDropShadow20">#33000000</color>
+    <color name="blackDropShadow40">#66000000</color>
+    <color name="registrationTextFieldBGColor">#47FFFFFF</color>
+    <color name="registrationTextFieldHintColor">#CCFFFFFF</color>
+    <color name="headerTextColor">#2E2B26</color>
+    <color name="chooseBikeBGGrayColor">#F9F9F9</color>
+    <color name="minutesGrayColor">#898989</color>
+    <color name="shadowColor">#33EA571C</color>
+    <color name="lineGrayColor">#CCCCCC</color>
+    <color name="uploadBGColor">#F5F5F5</color>
+    <color name="uploadImageHereTextColor">#707070</color>
+    <color name="leaderboardGrayTextColor">#5A5A5A</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
